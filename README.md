@@ -11,13 +11,13 @@ The platform combines a React-based frontend with a Python FastAPI backend to pr
 ## 📸 Application Screenshots
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/Dashboard.png)
 
 ### Code Analysis
-![Code Analysis](screenshots/code-analysis.png)
+![Code Analysis](screenshots/CodeAnalysis.png)
 
 ### Security Analysis
-![Security Analysis](screenshots/security-analysis.png)
+![Security Analysis](screenshots/SecurityAnalysis.png)
 
 
 ## ✨ Key Features
