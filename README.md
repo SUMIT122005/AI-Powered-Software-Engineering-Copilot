@@ -8,6 +8,18 @@ The AI-Powered Software Engineering Copilot is a web-based application that prov
 
 The platform combines a React-based frontend with a Python FastAPI backend to provide an interactive developer dashboard.
 
+## 📸 Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Code Analysis
+![Code Analysis](screenshots/code-analysis.png)
+
+### Security Analysis
+![Security Analysis](screenshots/security-analysis.png)
+
+
 ## ✨ Key Features
 
 - **Code Analysis:** Analyze source code and identify potential improvements.
